@@ -24,6 +24,7 @@ body{
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    background-color: rgba(48, 47, 47, 0.91);
 }
 
 main{
@@ -31,10 +32,13 @@ main{
 }
 
 .cabecalho-link{
-color: rgb(2, 11, 12);
+color: rgb(56, 105, 210);
 text-decoration: none;
 }
 
 h1{
-    color: rgb(245, 247, 248);
+    color: rgba(38, 38, 39, 0.767);
+}
+footer{
+    background-color: aqua;
 }
