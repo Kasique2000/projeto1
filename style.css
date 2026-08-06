@@ -38,6 +38,7 @@ text-decoration: none;
 
 h1{
     color: rgba(38, 38, 39, 0.767);
+    font-size: 28px;
 }
 footer{
     background-color: aqua;
