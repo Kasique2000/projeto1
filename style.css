@@ -8,7 +8,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgb(46, 64, 64);
+    background-color: rgb(85, 245, 245);
 }
 
 .cartao {
@@ -31,7 +31,7 @@ main{
 }
 
 .cabecalho-link{
-color: aliceblue;
+color: rgb(2, 11, 12);
 text-decoration: none;
 }
 
